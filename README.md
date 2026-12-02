@@ -120,7 +120,7 @@ The following results (%) are reported in our paper.
 
 ### Download Trained Checkpoints
 
-To reproduce the reported results without retraining, download the corresponding trained checkpoints: [Baidu Netdisk](链接:https://pan.baidu.com/s/11DXAktNotWmdN364QTBmpw?pwd=uqpw 提取码:uqpw 复制这段内容后打开百度网盘手机App，操作更方便哦)
+To reproduce the reported results without retraining, download the corresponding trained checkpoints: [Baidu Netdisk](https://pan.baidu.com/s/11DXAktNotWmdN364QTBmpw?pwd=uqpw)
 
 The download is organized into the following experiment folders. Place them under `./logs/` and preserve their original names:
 
